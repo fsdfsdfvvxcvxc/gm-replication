@@ -1,0 +1,43 @@
+==============================================================================
+DESCRIPTIVES vs paper Table A.1 (employed, 18-55, border sample)
+==============================================================================
+  variable           ours    paper
+  sleep_h           8.355    8.284
+  TEAGE            38.604   38.543
+  female            0.511    0.506
+  white             0.824    0.826
+  black             0.110    0.104
+  married           0.556    0.559
+  weekend           0.505    0.502
+  nkids             1.137    1.114
+  sleep sd          1.992    1.965
+  N                13,620   16,557   <- paper includes 2003; public file cannot
+
+==============================================================================
+TABLES 1 & 2 — effect of late sunset on sleep [MINUTES]
+  treatment = LS_paper (geographic), as the paper defines it
+==============================================================================
+  employed, 250 mi                             -11.6 (  4.3)*** N=13,620  paper: -18.9 (4.8)
+  employed, 100 mi                             -24.8 (  9.0)**  N= 3,165  paper: -22.8 (9.5)
+  NON-employed, 250 mi                         +11.9 ( 10.8)    N= 4,089  paper:  +6.9 (18.6)
+
+==============================================================================
+TABLE A.11 — the seasonal split (SAMPLE SPLITS, as the paper does it)
+==============================================================================
+  winter (standard time)                       -20.8 (  7.2)*** N= 5,145  paper: -18.7
+  summer (DST)                                  -5.8 (  6.3)    N= 8,475  paper: -15.3
+
+  Same, with treatment CORRECTED for Arizona / pre-2006 Indiana
+  (those counties have NO clock gap in summer -- see 03_sample.py):
+  winter, corrected                            -20.8 (  7.2)*** N= 5,145  
+  summer, corrected                             +2.2 (  6.3)    N= 8,475  
+
+  late-sunset diaries with NO real clock gap: 580 of 6,121 (9.5%) -- all AZ + pre-06 IN, all summer
+
+==============================================================================
+PERIOD SPLIT — is the effect stable? (employed 18-55, 250 mi)
+==============================================================================
+  2004-2008                                    -17.2 (  5.0)*** N= 6,660  
+  2009-2013                                     -6.4 (  6.3)    N= 6,960  
+  2014-2019                                    +14.9 (  7.2)**  N= 5,959  
+  2020-2024                                     -0.7 (  8.8)    N= 3,544  

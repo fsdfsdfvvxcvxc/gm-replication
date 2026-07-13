@@ -1,0 +1,59 @@
+==============================================================================
+H1 SEASONAL — is the effect concentrated in summer, as the campaign assumed?
+   LS = WINTER effect | summer:LS = summer MINUS winter
+   paper window 2004-2013, primary spec (AZ + pre-06 IN dropped)
+==============================================================================
+  unweighted  (N=12,637)
+    winter effect                -17.4 (  9.9)*   p=0.086
+    summer - winter              +12.1 ( 14.4)    p=0.403
+  ATUS-weighted (average calendar day)  (N=12,637)
+    winter effect                -16.9 ( 12.3)    p=0.176
+    summer - winter               -0.7 ( 17.7)    p=0.967
+
+  => the SE on the seasonal difference is 15-18 min against a ~20 min effect.
+     The sign even flips with weighting. This test has NO POWER.
+     Nobody -- not the paper, not us -- can answer the seasonal question.
+
+==============================================================================
+H2 TEMPORAL — is the effect stable over time?   [3 clusterings]
+==============================================================================
+  cluster: 10-mile bins (paper)
+    effect in 2004                -8.1 (  4.5)*   p=0.076
+    change per year               +0.7 (  0.3)**  p=0.023
+  cluster: county
+    effect in 2004                -8.1 (  4.7)*   p=0.082
+    change per year               +0.7 (  0.3)**  p=0.042
+  cluster: state
+    effect in 2004                -8.1 (  4.6)*   p=0.085
+    change per year               +0.7 (  0.3)**  p=0.028
+
+  => robust everywhere. The effect shrinks ~0.7 min/yr and is gone by the 2020s.
+
+==============================================================================
+H3 MECHANISM — is the effect weekday-only? (rigid morning schedules)
+   paper window, fully interacted
+==============================================================================
+  unweighted  (N=12,637)
+    weekday effect               -17.0 (  7.2)**  p=0.022
+    weekend - weekday            +14.9 ( 11.9)    p=0.214
+  ATUS-weighted  (N=12,637)
+    weekday effect               -18.1 (  8.0)**  p=0.029
+    weekend - weekday             +3.3 ( 14.1)    p=0.814
+
+  => point estimates lean weekday-only, but p=0.2-0.8. Also underpowered.
+
+==============================================================================
+BANDWIDTH SWEEP — 250 mi is very wide for a discontinuity design
+==============================================================================
+     bw         winter effect        N
+     50      +50.4 ( 50.1)         329
+     75      -88.4 ( 29.4)**       592
+    100      -57.8 ( 14.3)***    1,114
+    150      -26.1 ( 13.3)*      1,998
+    200      -26.6 ( 12.0)**     3,110
+    250      -19.4 (  9.0)**     4,762
+    280      -19.4 (  9.0)**     4,762
+
+  => tightening toward a credible local comparison makes the effect BIGGER,
+     not smaller. This is a real weakness of the paper, but it does not
+     run in the campaign's favour.

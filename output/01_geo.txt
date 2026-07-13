@@ -1,0 +1,9 @@
+downloading US county polygons...
+counties (contiguous US): 3108
+
+=== VALIDATION: paper Figure 4 (sunset discontinuity) ===
+  mean sunset just WEST of border: 17.90   paper's figure: ~17.85
+  mean sunset just EAST of border: 18.81   paper's figure: ~18.83
+  RD estimate of the jump:  +0.993 h (+59.6 min)
+  theoretical value:        +1.000 h (+60.0 min)
+  => backbone reproduces the paper's first stage.

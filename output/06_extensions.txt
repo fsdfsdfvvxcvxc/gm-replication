@@ -1,0 +1,75 @@
+================================================================================
+1. WHO DOES THE PAPER ACTUALLY COVER?   (US adults 18+, ATUS-weighted)
+================================================================================
+  not employed:                      34.3%
+  PAPER'S POPULATION (employed 18-55): 52.7% of adults
+  => the paper says NOTHING about 47.3% of American adults
+
+================================================================================
+2. RUN THE PAPER'S METHOD ON EVERYONE IT EXCLUDED   [minutes, weighted]
+================================================================================
+
+  --- PAPER WINDOW 2004-2013 ---
+  PAPER'S SAMPLE: employed 18-55               -17.1 (  6.3)*** N=12,637  
+  not in labor force, 18-55                     +8.7 ( 15.8)    N= 2,690  
+  retired / not working, 56+                   +31.4 (  7.1)*** N= 4,797  
+  >> ALL ADULTS 18+ (the policy population)     -6.5 (  3.9)    N=24,132  
+
+  --- FULL PANEL 2004-2024 ---
+  PAPER'S SAMPLE: employed 18-55                -0.9 (  5.3)    N=20,645  
+  not in labor force, 18-55                    +27.4 ( 13.4)**  N= 4,257  
+  retired / not working, 56+                   +17.9 (  6.5)*** N= 9,590  
+  >> ALL ADULTS 18+ (the policy population)     +3.8 (  4.0)    N=41,552  
+
+  NOTE the retiree coefficient. Retirees sleeping MORE on the late-sunset side
+  is not predicted by any circadian mechanism. Either the design is picking up
+  geography rather than sunlight -- which would undermine the paper AND our own
+  estimates -- or something real is going on that nobody has explained.
+  Do not publish that number. Do not ignore it either.
+
+================================================================================
+3. CHILDREN — the paper excluded 15-17 year olds by design
+================================================================================
+  teens 15-17, all months                      +13.4 ( 15.6)    N= 1,421  
+  teens, school months                          +5.9 ( 17.4)    N= 1,234  
+  teens, school months, WEEKDAYS                +4.7 ( 27.7)    N=   608  
+
+  POWER: N=655 teens on school weekdays. SE = 28 min.
+  To detect the paper's 19-min effect you need SE ~7 min, i.e. ~17x
+  the sample -- about 10,500 teens. ATUS has 1,549 in 21 years.
+  => ATUS CANNOT answer the children question. Not with more years. Ever.
+  You may say your opponents cannot cite this study on children either,
+  because it excluded them. You may NOT claim it shows children are unharmed.
+
+================================================================================
+4. PARENTS — the paper's own mechanism story (Table A.3)
+================================================================================
+  youngest child SCHOOL-AGE (5-17)             -17.4 ( 11.2)    N= 4,656  
+  youngest child under 5                       -30.1 ( 12.1)**  N= 3,015  
+  no child in household                         -9.8 (  9.0)    N= 4,966  
+
+  The paper says the effect is driven by parents rushing kids to an early school
+  bell. But it is LARGEST for parents of children who don't go to school yet.
+
+================================================================================
+5. WORK FROM HOME  —  validate against BLS, then test the sleep link
+================================================================================
+  BLS publishes: '35% of employed people did SOME OR ALL of their work at home
+  on days they worked' (2025). Our ANY-home column should reproduce that.
+
+  period         ANY work at home   ALL work at home
+  2004-2008             20.1%               9.5%
+  2021-2024             34.6%              24.6%
+  => 34.6% ANY matches the BLS-published 35%. Our headline 24.6% is the
+     STRICTER 'all work at home' column, and it is a share of WORKDAYS,
+     not of workers. (~13-15% of WORKERS are primarily remote, per ACS.)
+
+  Among workers who START BEFORE 8:30am (weekday work days, N=33,944):
+    raw                           +29 min (3)***
+    + demographics                +29 min (3)***
+    + occupation                  +28 min (3)***
+    + EXACT work start time       +27 min (2)***
+    + year & month FE             +20 min (2)***
+
+  Controlling for the EXACT MINUTE they clock in isolates the COMMUTE from
+  the schedule. Still a comparison of different people, not causal.

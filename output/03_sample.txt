@@ -1,0 +1,33 @@
+county identified (GTCO>0) by year — note 2003 and early 2004 are ZERO:
+            n  matched   pct
+TUYEAR                      
+2003    20720        0   0.0
+2004    13973     2314  16.6
+2005    13038     5434  41.7
+2006    12943     5889  45.5
+2007    12248     5583  45.6
+2008    12723     5789  45.5
+2009    13133     6016  45.8
+2010    13260     6050  45.6
+2011    12479     5749  46.1
+2012    12443     5660  45.5
+2013    11385     5242  46.0
+2014    11592     5430  46.8
+2015    10905     4911  45.0
+2016    10493     4485  42.7
+2017    10223     4444  43.5
+2018     9593     4144  43.2
+2019     9435     4111  43.6
+2020     8782     3826  43.6
+2021     9087     4007  44.1
+2022     8136     3520  43.3
+2023     8548     3672  43.0
+2024     7669     3227  42.1
+
+  ATUS-CPS gained the county code (GTCO) only in May 2004.
+  The paper used 2003-2013 and reports a 44% match rate; we get 39.4% over 2003-2024 because 2003 is lost.
+  Verified in the 2003 ATUS-CPS data dictionary: the county variable GECO
+  is on the CPS file but has 'no corresponding variable' on ATUS-CPS.
+
+analysis sample (all ages, within 250 mi, sleep 2-16h): 48,703
+  paper-comparable (employed 18-55, 2004-2013):        13,620   [paper: 16,557, incl. 2003]
